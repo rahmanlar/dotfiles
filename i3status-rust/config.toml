@@ -1,0 +1,55 @@
+icons_format = "{icon}"
+
+[theme]
+theme = "semi-native"
+[theme.overrides]
+idle_fg = "#a9a989"
+info_fg = "#a9a989"
+end_seperator = "#d3d3d3"
+
+[icons]
+icons = "awesome4"
+
+[[block]]
+block = "temperature"
+format = " $icon $max "
+format_alt = " $icon $min min, $max max, $average avg "
+interval = 10
+chip = "*-isa-*"
+
+[[block]]
+block = "memory"
+format = " $icon $mem_used "
+format_alt = " $icon_swap $swap_used "
+
+[[block]]
+block = "battery"
+format = " $icon  $percentage "
+
+[[block]]
+block = "net"
+format = " $icon  {$signal_strength|Wired} "
+
+[[block]]
+block = "sound"
+format = " $icon {$volume |}"
+headphones_indicator = true
+[[block.click]]
+button = "left"
+cmd = "pavucontrol"
+[block.mappings]
+"bluez_output.5C_EB_68_78_E0_0A.1" = "Headphones"
+"alsa_output.pci-0000_00_1b.0.analog-stereo" = "Speakers"
+
+[[block]]
+block = "sound"
+format = " $icon {$volume |}"
+device_kind = "source"
+[[block.click]]
+button = "left"
+cmd = "pavucontrol"
+
+[[block]]
+block = "time"
+interval = 5
+format = " $timestamp.datetime(f:'%A %d, %R') "

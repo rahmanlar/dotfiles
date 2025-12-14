@@ -1,0 +1,17 @@
+max-visible=1
+font=JetBrainsMono Nerd Font
+
+actions=1
+icons=1
+markup=1
+
+padding=8
+
+background-color=#172c29
+text-color=#d3d3c5
+
+border-color=#2b5a53
+border-size=3
+border-radius=3
+
+default-timeout=4000
